@@ -20,11 +20,11 @@ O repositório está no commit inicial: `README.md` e, nesta change, o OpenSpec.
 
 ## Decisions
 
-### Uma coluna com largura limitada
+### Página larga, medida curta só na abertura
 
-A página usa uma coluna com `width: min(100% - 2rem, 40rem)`. No celular o texto ocupa a viewport. Em tela larga a medida de linha continua curta.
+A primeira versão usava uma coluna de 40rem, pílulas e uma faixa verde no topo. Lia-se como documento. A tela agora vai até 64rem. O nome ocupa a primeira dobra. A abertura fica em no máximo 34rem. Experiência e formação são linhas: no estreito, papel e data empilham; a partir de 52rem, a data fica à direita do papel. Os três repositórios são cartões. A lista de tecnologias é uma sequência com separador, sem pílula.
 
-Alternativa considerada: grelha de duas colunas, no estilo currículo. Foi descartada porque a página pedida é sóbria e não é uma barra lateral escura.
+Alternativa considerada: manter a coluna de 40rem e só aumentar o título. Foi descartada porque o recrutador ainda veria um texto estilizado.
 
 ### Sem movimento
 
@@ -40,7 +40,9 @@ Alternativa considerada: um único card do Magalu com os dois repositórios. Foi
 
 ### Cor e tipo
 
-Fundo `#f6f4ef`, texto `#1c1917`, texto secundário `#44403c`, destaque `#1e4d45`. Uma cor de destaque em links, na faixa e no foco. Fonte: `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`.
+Fundo `#f6f4ef`, cartão `#fffcf8`, texto `#1c1917`, texto secundário `#44403c`, destaque `#1e4d45`. O destaque fica no papel, nos rótulos de seção, nos links e no foco. Não há faixa no topo.
+
+O nome e os títulos usam a pilha editorial do sistema: `Iowan Old Style`, `Palatino Linotype`, Palatino, `Book Antiqua`, Georgia. Navegação, datas e tecnologias usam `Segoe UI`, `Helvetica Neue`, `system-ui`. Nenhuma fonte vem de servidor de terceiros. A escala vai de um rótulo pequeno ao nome em `clamp(3.25rem, 11vw, 6.75rem)`.
 
 O par texto/fundo fica acima de 4.5:1. O título, maior, fica acima de 3:1. O indicador de foco é um contorno de 3px na cor de destaque, com offset. O skip link entra na viewport em `:focus` e em `:focus-visible`.
 
