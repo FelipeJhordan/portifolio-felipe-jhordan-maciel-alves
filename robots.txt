@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap relativo: ainda não há URL pública do site.
+Sitemap: sitemap.xml
