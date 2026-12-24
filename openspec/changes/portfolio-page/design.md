@@ -2,7 +2,7 @@
 
 ## Context
 
-O repositório está no commit inicial: `README.md` e, nesta change, o OpenSpec. Não há build, nem URL pública. Ver `proposal.md` para o motivo. Os requisitos estão em `specs/pagina-portfolio/spec.md`.
+O repositório partiu do commit inicial: `README.md` e, nesta change, o OpenSpec. Não há build de framework. O host público é `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`. Ver `proposal.md` para o motivo. Os requisitos estão em `specs/pagina-portfolio/spec.md`.
 
 ## Goals / Non-Goals
 
@@ -11,12 +11,14 @@ O repositório está no commit inicial: `README.md` e, nesta change, o OpenSpec.
 - Uma coluna, mobile first, legível em 320px e confortável em tela larga.
 - Contraste e foco resolvidos na folha de estilo, sem script.
 - Três repositórios, cinco experiências e os contatos autorizados, em texto curto.
+- Publicar em GitHub Pages no host já definido, sem domínio próprio.
 
 **Non-Goals:**
 
-- Publicar o site, escolher domínio ou preencher `canonical` e `og:image`.
+- Domínio próprio, arquivo `CNAME` e `og:image`.
 - Trazer rua, telefone, WhatsApp, estágios excluídos ou repositórios de curso.
 - Adicionar tema escuro, barra lateral de currículo ou o visual antigo de editor.
+- Fazer merge ou push em `main` só para habilitar Pages.
 
 ## Decisions
 
@@ -52,13 +54,19 @@ Alternativa considerada: cinza médio para o texto secundário. Foi descartada p
 
 O pedido pede página sem JavaScript e, ao mesmo tempo, JSON-LD. O bloco usa `script type="application/ld+json"`. O navegador não executa esse tipo. Não há outro `script`, nem `src`, nem handler de evento.
 
-### SEO sem host inventado
+### SEO no host do GitHub Pages
 
-`title`, `description` e Open Graph usam o nome e o papel. Não há `og:image` nem `link rel="canonical"`.
+`title`, `description` e Open Graph usam o nome e o papel. Não há `og:image`. `og:url` e `link rel="canonical"` usam `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`, com a barra final.
 
-JSON-LD `Person`: `name`, `jobTitle`, `email`, `description` da abertura, `url` `https://github.com/FelipeJhordan`, `sameAs` com GitHub e LinkedIn, `address` só com `addressLocality` Uberaba e `addressRegion` Minas Gerais, e `alumniOf` com as duas escolas. Sem `streetAddress`, telefone ou URL `github.io`.
+JSON-LD `Person`: `name`, `jobTitle`, `email`, `description` da abertura, `url` `https://github.com/FelipeJhordan`, `sameAs` com GitHub e LinkedIn, `address` só com `addressLocality` Uberaba e `addressRegion` Minas Gerais, e `alumniOf` com as duas escolas. Sem `streetAddress` e sem telefone. O host da página não substitui a `url` da pessoa.
 
-`robots.txt` permite `/` e usa `Sitemap: sitemap.xml`. O `sitemap.xml` comenta a ausência de host e usa `<loc>/</loc>`.
+`robots.txt` permite `/`. A linha `Sitemap` e o `loc` do sitemap são a mesma URL, com a barra final. Os assets continuam relativos, como `css/styles.css`. Não há `base href`.
+
+### Só o site entra em `_site`
+
+O workflow copia `index.html`, `css/`, `img/` se existir, favicon se existir, `sitemap.xml`, `robots.txt` e `.nojekyll`. O upload usa `include-hidden-files` para o `.nojekyll` não sumir do artefato. `openspec/` e `.github/` ficam de fora. Não há `CNAME`.
+
+Alternativa considerada: publicar a raiz do repositório. Foi descartada porque a change e o workflow iriam para o site público.
 
 ### Arquivos
 
@@ -68,17 +76,17 @@ O skip link aponta para `main id="conteudo"`. A `nav` tem `aria-label="Seções 
 
 ## Risks / Trade-offs
 
-- [Sitemap com `<loc>/</loc>` não é absoluto] → Não inventar host. Trocar o `loc` quando existir URL pública.
+- [A linha `Sitemap` aponta a URL da página, não `sitemap.xml`] → O pedido usa a mesma URL com barra final nos quatro lugares. O arquivo `sitemap.xml` continua no site, com esse `loc`.
 - [Contraste do destaque] → O destaque é verde escuro sobre o fundo claro, no texto e no contorno, não um verde claro sobre creme.
 - [URL longa no card do Magalu] → `overflow-wrap: anywhere` e alvo com padding.
-- [`.nojekyll` não publica o site] → Só evita Jekyll se alguém publicar depois. Esta change não faz deploy.
+- [O workflow não está em `main`] → A API de Pages pode recusar `build_type=workflow` até o arquivo existir no branch padrão. Não fazer merge e não enviar commit para `main`. O erro fica no pull request.
 
 ## Migration Plan
 
 1. A página entra em `feature/portfolio-page`, com pull request para `develop`.
-2. Não há merge nesta change e não há deploy.
+2. O workflow publica a partir desse branch, de `develop` e de `main`. Não há merge nesta entrega e não há push em `main`.
 3. Rollback: fechar o pull request sem merge. `main` não muda.
 
 ## Open Questions
 
-Nenhuma. A URL pública fica de fora até existir um host de verdade.
+Nenhuma. O host público é `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`.
