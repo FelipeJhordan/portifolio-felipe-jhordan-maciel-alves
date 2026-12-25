@@ -152,11 +152,11 @@ A entrega SHALL incluir `index.html`, `css/styles.css`, `robots.txt`, `sitemap.x
 - **AND** a linha `Sitemap` e o `loc` são `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`
 
 ### Requirement: GitHub Pages
-O site SHALL ser publicado por GitHub Actions em `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`. O workflow SHALL copiar só os arquivos públicos para `_site`, incluindo `js/`, `i18n/` e `.nojekyll`. O artefato MUST NOT incluir `openspec/` nem `.github/`. A publicação MUST NOT usar domínio próprio nem arquivo `CNAME`.
+O site SHALL ser publicado por GitHub Actions em `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`. O workflow SHALL copiar só os arquivos públicos para `_site`, incluindo `css/`, `js/`, `i18n/` e `.nojekyll`. O retrato SHALL ser `css/felipe.jpg`, para entrar nessa cópia. O artefato MUST NOT incluir `openspec/` nem `.github/`. A publicação MUST NOT usar domínio próprio nem arquivo `CNAME`.
 
 #### Scenario: Pasta publicada
 - **WHEN** o workflow monta `_site`
-- **THEN** a pasta contém `index.html`, `css/`, `js/`, `i18n/`, `sitemap.xml`, `robots.txt` e `.nojekyll`
+- **THEN** a pasta contém `index.html`, `css/felipe.jpg`, `css/`, `js/`, `i18n/`, `sitemap.xml`, `robots.txt` e `.nojekyll`
 - **AND** `openspec/` e `.github/` ficam de fora
 - **AND** não existe `CNAME`
 
