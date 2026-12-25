@@ -181,6 +181,8 @@
     fill('[data-i18n="studies"]', copy.studiesTitle);
     fill('[data-i18n="contact"]', copy.contactTitle);
     fill('[data-i18n="lede"]', copy.lede);
+    fill('[data-i18n="cta-projects"]', copy.ctaProjects);
+    fill('[data-i18n="cta-contact"]', copy.ctaContact);
     fill('[data-i18n="footer"]', copy.footer);
     fill('[data-nav="about"]', copy.nav.about);
     fill('[data-nav="stack"]', copy.nav.stack);

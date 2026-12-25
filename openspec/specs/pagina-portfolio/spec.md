@@ -35,12 +35,20 @@ A página SHALL ser legível a partir de 320px, sem rolagem horizontal.
 - **WHEN** a largura visível é 320px
 - **THEN** o conteúdo cabe nessa largura e não exige rolagem horizontal
 
-### Requirement: Aparência sóbria
-A página SHALL usar fundo claro, uma cor de destaque, a pilha de fontes do sistema e texto curto.
+### Requirement: Aparência néon
+A página SHALL usar fundo escuro, acento ciano, detalhe magenta, sombra nas superfícies de destaque, a pilha de fontes do sistema e texto de corpo em cor clara.
 
 #### Scenario: Visual da página
 - **WHEN** a página é renderizada
-- **THEN** o fundo é claro, há uma única cor de destaque e a fonte é a do sistema
+- **THEN** o fundo é escuro, o nome usa ciano, o texto de corpo permanece claro e a fonte é a do sistema
+
+### Requirement: Ícones
+Cada seção numerada SHALL mostrar um ícone decorativo fora do título traduzido. Os links de contato SHALL mostrar um ícone de e-mail, de pessoa e de ramo. A página MUST NOT usar logo de terceiro.
+
+#### Scenario: Troca de idioma
+- **WHEN** o visitante troca o idioma
+- **THEN** os títulos traduzidos não contêm SVG
+- **AND** os ícones das seções e dos contatos continuam visíveis
 
 ### Requirement: Skip link
 O primeiro controle focável SHALL ser um skip link visível ao foco e com destino em `main`.
@@ -182,11 +190,11 @@ A experiência SHALL listar, da mais recente à mais antiga, só LuizaLabs, Marl
 - **AND** estágios de suporte de impressora e de TI de dois meses não aparecem
 
 ### Requirement: Faixa de tecnologias
-A faixa SHALL listar somente Java, Spring, Node.js, React, TypeScript, MongoDB, Kafka, GCP e AWS.
+A faixa SHALL listar somente Java, Spring, Node.js, React, TypeScript, Go, MongoDB, Kafka, RabbitMQ, GCP, AWS, Kibana e Argo.
 
 #### Scenario: Palavras da faixa
 - **WHEN** a faixa é lida
-- **THEN** aparecem exatamente essas nove palavras, sem outras tecnologias
+- **THEN** aparecem exatamente essas treze palavras, sem outras tecnologias
 
 ### Requirement: Três repositórios
 A página SHALL mostrar exatamente três repositórios, cada um com o link e uma frase: `luizalabs-java-challenge`, `desafio-magalu-backend` e `desafio-magalu-frontend`. O front do Magalu SHALL citar `https://desafio-magalu-frontend.vercel.app/`. A página MUST NOT chamar esses itens de produtos nem destacar jejum-zen, aprove-me, repositórios de curso ou a lista lateral de 2022.

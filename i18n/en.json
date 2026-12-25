@@ -20,6 +20,8 @@
   },
   "aboutTitle": "About",
   "lede": "Mid-level full-stack developer at LuizaLabs, on fulfillment systems. Assortment work is Java and Spring. Supply work is Node.js. The interface is React.",
+  "ctaProjects": "Projects",
+  "ctaContact": "Contact",
   "stackTitle": "Technologies",
   "stack": ["Java", "Spring", "Node.js", "React", "TypeScript", "Go", "MongoDB", "Kafka", "RabbitMQ", "GCP", "AWS", "Kibana", "Argo"],
   "experienceTitle": "Experience",

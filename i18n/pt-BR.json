@@ -20,6 +20,8 @@
   },
   "aboutTitle": "Sobre",
   "lede": "Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. No sortimento, o back-end é Java e Spring. No abastecimento, Node.js. A interface é React.",
+  "ctaProjects": "Projetos",
+  "ctaContact": "Contato",
   "stackTitle": "Tecnologias",
   "stack": ["Java", "Spring", "Node.js", "React", "TypeScript", "Go", "MongoDB", "Kafka", "RabbitMQ", "GCP", "AWS", "Kibana", "Argo"],
   "experienceTitle": "Experiência",

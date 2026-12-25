@@ -11,55 +11,24 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/">
   <link rel="canonical" href="https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/">
+  <meta name="theme-color" content="#07060f">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json" id="person-ld">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Felipe Jhordan",
-      "jobTitle": "Desenvolvedor full-stack pleno",
-      "description": "Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. Back-end em Java e Node.js, interface em React.",
-      "email": "felipejordan.alves@gmail.com",
-      "url": "https://github.com/FelipeJhordan",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Uberaba",
-        "addressRegion": "Minas Gerais"
-      },
-      "sameAs": [
-        "https://github.com/FelipeJhordan",
-        "https://www.linkedin.com/in/felipejhordanalves/"
-      ],
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Instituto Federal do Triângulo Mineiro"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "UFTM"
-        }
-      ],
-      "worksFor": {
-        "@type": "Organization",
-        "name": "LuizaLabs"
-      }
-    }
+    {"@context":"https://schema.org","@type":"Person","name":"Felipe Jhordan","jobTitle":"Desenvolvedor full-stack pleno","description":"Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. Back-end em Java e Node.js, interface em React.","email":"felipejordan.alves@gmail.com","url":"https://github.com/FelipeJhordan","address":{"@type":"PostalAddress","addressLocality":"Uberaba","addressRegion":"Minas Gerais"},"sameAs":["https://github.com/FelipeJhordan","https://www.linkedin.com/in/felipejhordanalves/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Instituto Federal do Triângulo Mineiro"},{"@type":"CollegeOrUniversity","name":"UFTM"}],"worksFor":{"@type":"Organization","name":"LuizaLabs"}}
   </script>
   <script src="js/i18n.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <header class="wrap hero">
-    <div class="topbar">
-      <p class="place">Uberaba, Minas Gerais, Brasil. Trabalho remoto.</p>
-      <div class="lang" role="group" data-lang-group aria-label="Idioma">
-        <button type="button" data-set-lang="pt-BR" aria-pressed="true">Português</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
-      </div>
+  <header class="bar">
+    <a class="brand" href="#sobre">
+      <span class="brand-mark" aria-hidden="true">FJ</span>
+      Felipe Jhordan
+    </a>
+    <div class="lang" role="group" data-lang-group aria-label="Idioma">
+      <button type="button" data-set-lang="pt-BR" aria-pressed="true">PT</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
     </div>
-    <h1>Felipe Jhordan</h1>
-    <p class="role">Desenvolvedor full-stack pleno</p>
     <nav aria-label="Seções da página">
       <ul>
         <li><a href="#sobre" data-nav="about">Sobre</a></li>
@@ -72,43 +41,64 @@
       </ul>
     </nav>
   </header>
-  <main id="conteudo" class="wrap" tabindex="-1">
-    <noscript>
-      <p class="noscript">Ative o JavaScript para ler esta página. E-mail: <a href="mailto:felipejordan.alves@gmail.com">felipejordan.alves@gmail.com</a></p>
-    </noscript>
-    <section id="sobre" aria-labelledby="titulo-sobre">
-      <h2 id="titulo-sobre" data-i18n="about">Sobre</h2>
+  <main id="conteudo" tabindex="-1">
+    <noscript><p class="noscript">Ative o JavaScript para ler esta página. E-mail: <a href="mailto:felipejordan.alves@gmail.com">felipejordan.alves@gmail.com</a></p></noscript>
+    <section class="hero" id="sobre" aria-labelledby="nome">
+      <p class="mono" aria-hidden="true">FJ</p>
+      <p class="where"><span class="dot" aria-hidden="true"></span><span class="place">Uberaba, Minas Gerais, Brasil. Trabalho remoto.</span></p>
+      <h1 id="nome">Felipe Jhordan</h1>
+      <p class="role">Desenvolvedor full-stack pleno</p>
       <p class="lede" data-i18n="lede">Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. No sortimento, o back-end é Java e Spring. No abastecimento, Node.js. A interface é React.</p>
+      <p class="cta">
+        <a class="pill" href="#projetos"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><path d="M4.25 7.75h5.25l1.75 2h8.5v9.5h-15.5Z"/></svg><span data-i18n="cta-projects">Projetos</span></a>
+        <a class="ghost" href="#contato"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><path d="M4.25 7h15.5v11.25h-15.5ZM4.25 7.85 12 13.15 19.75 7.85"/></svg><span data-i18n="cta-contact">Contato</span></a>
+      </p>
     </section>
     <section id="tecnologias" aria-labelledby="titulo-tecnologias">
+      <p class="index">01</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 4.25 19.75 8.25 12 12.25 4.25 8.25ZM4.25 12 12 16 19.75 12M4.25 15.75 12 19.75 19.75 15.75"/></svg></span>
       <h2 id="titulo-tecnologias" data-i18n="stack">Tecnologias</h2>
-      <ul class="stack" data-stack></ul>
+      <ul class="chips" data-stack></ul>
     </section>
     <section id="experiencia" aria-labelledby="titulo-experiencia">
+      <p class="index">02</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M9 7.25V6.5A1.25 1.25 0 0 1 10.25 5.25h3.5A1.25 1.25 0 0 1 15 6.5v.75M4.5 7.25h15v12h-15ZM4.5 12h15"/></svg></span>
       <h2 id="titulo-experiencia" data-i18n="experience">Experiência</h2>
       <div class="jobs" data-jobs></div>
     </section>
     <section id="projetos" aria-labelledby="titulo-projetos">
+      <p class="index">03</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M4.25 7.75h5.25l1.75 2h8.5v9.5h-15.5Z"/></svg></span>
       <h2 id="titulo-projetos" data-i18n="projects">Projetos</h2>
-      <div class="cards" data-projects></div>
+      <div class="window">
+        <div class="chrome">
+          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="file">repositorios.txt</span>
+        </div>
+        <div class="cards" data-projects></div>
+      </div>
     </section>
     <section id="formacao" aria-labelledby="titulo-formacao">
+      <p class="index">04</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 6.25C10.15 5 7.7 4.6 4.5 5.1V17.6c3-.45 5.45-.05 7.5 1.35 2.05-1.4 4.5-1.8 7.5-1.35V5.1C16.3 4.6 13.85 5 12 6.25ZM12 6.25V18.95"/></svg></span>
       <h2 id="titulo-formacao" data-i18n="education">Formação</h2>
-      <div class="jobs" data-education></div>
+      <div class="courses" data-education></div>
     </section>
     <section id="estudos" aria-labelledby="titulo-estudos">
+      <p class="index">05</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 3.5 13.45 9.35 19.5 12 13.45 14.65 12 20.5 10.55 14.65 4.5 12 10.55 9.35Z"/></svg></span>
       <h2 id="titulo-estudos" data-i18n="studies">Estudos</h2>
-      <ul class="studies" data-studies></ul>
+      <ul class="quiet" data-studies></ul>
     </section>
     <section id="contato" aria-labelledby="titulo-contato">
+      <p class="index">06</p>
+      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M4.25 7h15.5v11.25h-15.5ZM4.25 7.85 12 13.15 19.75 7.85"/></svg></span>
       <h2 id="titulo-contato" data-i18n="contact">Contato</h2>
       <ul class="contact" data-contacts></ul>
     </section>
   </main>
   <footer>
-    <div class="wrap">
-      <p data-i18n="footer">Felipe Jhordan · Uberaba, Minas Gerais</p>
-    </div>
+    <p class="footer-note" data-i18n="footer">Felipe Jhordan · Uberaba, Minas Gerais</p>
   </footer>
 </body>
 </html>
