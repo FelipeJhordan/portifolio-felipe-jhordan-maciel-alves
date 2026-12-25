@@ -214,9 +214,21 @@
     });
   });
 
+  function catalogRoot() {
+    var scripts = document.getElementsByTagName("script");
+    var index;
+    for (index = scripts.length - 1; index >= 0; index -= 1) {
+      var src = scripts[index].getAttribute("src") || "";
+      if (src.indexOf("i18n.js") !== -1) return src.replace(/js\/i18n\.js.*$/, "");
+    }
+    return "";
+  }
+
+  var root = catalogRoot();
+
   Promise.all([
-    fetch("i18n/pt-BR.json").then(function (response) { return response.json(); }),
-    fetch("i18n/en.json").then(function (response) { return response.json(); })
+    fetch(root + "i18n/pt-BR.json").then(function (response) { return response.json(); }),
+    fetch(root + "i18n/en.json").then(function (response) { return response.json(); })
   ]).then(function (loaded) {
     catalogs["pt-BR"] = loaded[0];
     catalogs.en = loaded[1];
