@@ -1,0 +1,149 @@
+{
+  "lang": "en",
+  "locale": "en_US",
+  "metaTitle": "Felipe Jhordan — Mid-level full-stack developer",
+  "metaDescription": "Felipe Jhordan, a mid-level full-stack developer in Uberaba. He works at LuizaLabs on fulfillment, with Java, Node.js, and React.",
+  "skip": "Skip to content",
+  "place": "Uberaba, Minas Gerais, Brazil. Remote work.",
+  "name": "Felipe Jhordan",
+  "role": "Mid-level full-stack developer",
+  "navLabel": "Page sections",
+  "langLabel": "Language",
+  "nav": {
+    "about": "About",
+    "stack": "Technologies",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "studies": "Studies",
+    "contact": "Contact"
+  },
+  "aboutTitle": "About",
+  "lede": "Mid-level full-stack developer at LuizaLabs, on fulfillment systems. Assortment work is Java and Spring. Supply work is Node.js. The interface is React.",
+  "stackTitle": "Technologies",
+  "stack": ["Java", "Spring", "Node.js", "React", "TypeScript", "Go", "MongoDB", "Kafka", "RabbitMQ", "GCP", "AWS", "Kibana", "Argo"],
+  "experienceTitle": "Experience",
+  "jobs": [
+    {
+      "company": "LuizaLabs",
+      "role": "Mid-level full-stack developer",
+      "when": "June 2024 to present · remote",
+      "body": [
+        "On the fulfillment assortment and experience squads, he maintains microservices that approve, validate, and adjust product data, using Java, Spring, MongoDB, Redis, Kafka, and GCP.",
+        "He watches the applications with Kibana, Datadog, and Grafana. On the interface, he builds React microfrontends and a Node.js BFF.",
+        "On supply, he evolves stock modules with NestJS, Fastify, MongoDB, MySQL, and RabbitMQ, plus PySpark and Airflow pipelines. He also writes SQL queries and views for the data team."
+      ]
+    },
+    {
+      "company": "Marlabs Brasil",
+      "role": "Full-stack developer",
+      "when": "November 2023 to April 2024 · Uberaba",
+      "body": [
+        "At Serasa, he built billing endpoints and changed the recognition batch, with Java, Spring, SQL Server, JUnit, and Mockito. He wrote T-SQL reports and contract screens in Angular and OutSystems.",
+        "At Stemmarket, he worked on the clinic system: orders, clients, documents, quotes, and profiles."
+      ]
+    },
+    {
+      "company": "MadeiraMadeira",
+      "role": "Systems analyst",
+      "when": "June 2022 to September 2023 · Curitiba",
+      "body": [
+        "On the catalog, he maintained monoliths and microservices with Node.js (Express, NestJS, and Serverless) and Go, on AWS (S3, SNS, SQS, and Lambda), with MongoDB and Redis.",
+        "He built internal libraries and CLIs, New Relic dashboards, and Jest tests. He also helped neighboring teams in PHP and Python repositories."
+      ]
+    },
+    {
+      "company": "Usemobile",
+      "role": "Full-stack developer",
+      "when": "January 2022 to April 2022 · Ouro Preto",
+      "body": [
+        "On a fixed-scope backend, he used NestJS, Jest, TypeORM, and SQL Server. He sent Firebase notifications to mobile and web."
+      ]
+    },
+    {
+      "company": "Cândido Empresarial",
+      "role": "Internship",
+      "when": "September 2020 to April 2021 · Uberaba",
+      "body": [
+        "On the ERP, he maintained scheduling, accounts payable, cash flow, and batches, with Angular, AdonisJS, and PostgreSQL. He also built dashboards and did occasional maintenance on the Delphi legacy system."
+      ]
+    }
+  ],
+  "projectsTitle": "Projects",
+  "projects": [
+    {
+      "title": "Match log",
+      "summary": "A Java 17 technical challenge: read a match log, count kills, and store them in MongoDB, with Spring, Docker, and tests.",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/luizalabs-java-challenge",
+          "label": "github.com/FelipeJhordan/luizalabs-java-challenge"
+        }
+      ]
+    },
+    {
+      "title": "Magalu challenge API",
+      "summary": "The API receives a file and returns the processed file.",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/desafio-magalu-backend",
+          "label": "github.com/FelipeJhordan/desafio-magalu-backend"
+        }
+      ]
+    },
+    {
+      "title": "Magalu challenge interface",
+      "summary": "The front end covers navigation and form validation.",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/desafio-magalu-frontend",
+          "label": "github.com/FelipeJhordan/desafio-magalu-frontend"
+        },
+        {
+          "href": "https://desafio-magalu-frontend.vercel.app/",
+          "label": "https://desafio-magalu-frontend.vercel.app/"
+        }
+      ]
+    }
+  ],
+  "educationTitle": "Education",
+  "education": [
+    {
+      "title": "Systems Analysis and Development",
+      "when": "March 2018 to December 2023",
+      "school": "Instituto Federal do Triângulo Mineiro"
+    },
+    {
+      "title": "Information Technology technician",
+      "when": "March 2017 to August 2018",
+      "school": "UFTM"
+    }
+  ],
+  "studiesTitle": "Studies",
+  "studies": [
+    "Kubernetes",
+    "RabbitMQ",
+    "Authentication and authorization: JWT, ACL, and RBAC",
+    "Software architecture fundamentals",
+    "Go"
+  ],
+  "contactTitle": "Contact",
+  "contacts": [
+    {
+      "href": "mailto:felipejordan.alves@gmail.com",
+      "label": "felipejordan.alves@gmail.com"
+    },
+    {
+      "href": "https://www.linkedin.com/in/felipejhordanalves/",
+      "label": "linkedin.com/in/felipejhordanalves"
+    },
+    {
+      "href": "https://github.com/FelipeJhordan",
+      "label": "github.com/FelipeJhordan"
+    }
+  ],
+  "footer": "Felipe Jhordan · Uberaba, Minas Gerais",
+  "jobTitle": "Mid-level full-stack developer",
+  "personDescription": "Mid-level full-stack developer at LuizaLabs, on fulfillment systems. Backend in Java and Node.js, interface in React.",
+  "noscript": "Enable JavaScript to read this page."
+}
