@@ -6,8 +6,8 @@ O repositório público só tem um README. Felipe Jhordan precisa de uma página
 
 ## What Changes
 
-- Nova página estática em HTML e CSS, sem framework e sem JavaScript, em português (`pt-BR`), mobile first a partir de 320px.
-- Arquivos de publicação: `index.html`, `css/styles.css`, `robots.txt`, `sitemap.xml` e `.nojekyll`.
+- Nova página estática em HTML e CSS, sem framework, mobile first a partir de 320px. O texto visível fica em `i18n/pt-BR.json` e `i18n/en.json`. O único script executável é `js/i18n.js`, que troca o idioma. O padrão é português (`pt-BR`).
+- Arquivos de publicação: `index.html`, `css/styles.css`, `js/i18n.js`, `i18n/pt-BR.json`, `i18n/en.json`, `robots.txt`, `sitemap.xml` e `.nojekyll`.
 - Acessibilidade e SEO mínimos: skip link, landmarks, hierarquia de títulos, foco visível, contraste, alvos de toque, viewport, `prefers-reduced-motion`, title, description, Open Graph e JSON-LD `Person`.
 - Conteúdo limitado aos fatos autorizados: apresentação, cinco experiências, três repositórios, formação, e-mail, LinkedIn e GitHub.
 - Fora da página: endereço de rua, telefone, WhatsApp, URL canônica, `og:image` e qualquer host inventado (`github.io` ou similar).

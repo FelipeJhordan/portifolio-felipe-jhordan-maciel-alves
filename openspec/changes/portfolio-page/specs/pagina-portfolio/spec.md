@@ -7,20 +7,26 @@ A página pública apresenta Felipe Jhordan em uma única tela estática, só co
 ## ADDED Requirements
 
 ### Requirement: Página estática
-A página SHALL ser HTML e CSS, sem JavaScript executável e sem framework. O único `script` SHALL ser JSON-LD com `type="application/ld+json"`. Os caminhos de asset SHALL ser relativos.
+A página SHALL ser HTML e CSS, sem framework. O texto visível SHALL ficar em `i18n/pt-BR.json` e `i18n/en.json`. O único script executável SHALL ser `js/i18n.js`. O JSON-LD SHALL continuar em `script` com `type="application/ld+json"`. Os caminhos de asset SHALL ser relativos.
 
-#### Scenario: Documento sem script executável
+#### Scenario: Documento sem framework
 - **WHEN** o visitante abre `index.html`
-- **THEN** não há `script` executável nem dependência de framework
-- **AND** o único `script` tem `type="application/ld+json"`
-- **AND** a folha de estilo é referenciada por caminho relativo
+- **THEN** não há framework
+- **AND** o script executável é só `js/i18n.js`
+- **AND** existe um `script` com `type="application/ld+json"`
+- **AND** a folha de estilo e os JSON de idioma são referenciados por caminho relativo
 
 ### Requirement: Idioma
-O documento SHALL declarar o idioma `pt-BR`.
+O documento SHALL abrir em `pt-BR`. Um controle SHALL trocar o texto visível para inglês e de volta para português, e SHALL atualizar `lang`.
 
-#### Scenario: Atributo lang
-- **WHEN** o elemento raiz é lido
-- **THEN** `html` tem `lang` igual a `pt-BR`
+#### Scenario: Idioma inicial
+- **WHEN** o visitante abre a página sem uma escolha guardada
+- **THEN** `html` tem `lang` igual a `pt-BR` e o texto visível está em português
+
+#### Scenario: Troca para inglês
+- **WHEN** o visitante aciona o controle de inglês
+- **THEN** o texto visível passa a ser o de `i18n/en.json`
+- **AND** `html` tem `lang` igual a `en`
 
 ### Requirement: Largura mínima
 A página SHALL ser legível a partir de 320px, sem rolagem horizontal.

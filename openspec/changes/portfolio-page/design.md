@@ -26,11 +26,11 @@ A primeira versão usava uma coluna de 40rem, pílulas e uma faixa verde no topo
 
 Alternativa considerada: manter a coluna de 40rem e só aumentar o título. Foi descartada porque o recrutador ainda veria um texto estilizado.
 
-### Sem movimento
+### Movimento curto
 
-Não há animação nem transição. `@media (prefers-reduced-motion: reduce)` ainda zera `animation`, `transition` e `scroll-behavior`, para o caso de um ajuste futuro.
+A entrada das seções sobe alguns pixels. O cartão desloca 4px no hover. `@media (prefers-reduced-motion: reduce)` zera `animation`, `transition` e `scroll-behavior`.
 
-Alternativa considerada: um fade curto na entrada. Foi descartada porque a spec prefere página sem movimento.
+Alternativa considerada: animação contínua. Foi descartada para a página continuar sóbria.
 
 ### Três cards, um por repositório
 
@@ -48,9 +48,11 @@ O par texto/fundo fica acima de 4.5:1. O título, maior, fica acima de 3:1. O in
 
 Alternativa considerada: cinza médio para o texto secundário. Foi descartada pelo risco de cair abaixo de 4.5:1.
 
-### JSON-LD num script que não executa
+### Texto nos JSON de idioma
 
-O pedido pede página sem JavaScript e, ao mesmo tempo, JSON-LD. O bloco usa `script type="application/ld+json"`. O navegador não executa esse tipo. Não há outro `script`, nem `src`, nem handler de evento.
+O dono pediu o texto fora do HTML e um botão português/inglês. Os catálogos são `i18n/pt-BR.json` e `i18n/en.json`. `js/i18n.js` só escolhe um catálogo e preenche a página. Não há chamada a um modelo na hora do clique. O padrão é `pt-BR`. A escolha fica em `localStorage`.
+
+O JSON-LD continua em `script type="application/ld+json"`. O navegador não executa esse tipo. O HTML guarda o português nos nós que o script reescreve, para o título e a abertura existirem antes do fetch.
 
 ### SEO sem host inventado
 
