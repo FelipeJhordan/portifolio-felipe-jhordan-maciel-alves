@@ -10,7 +10,7 @@ O repositório público só tem um README. Felipe Jhordan precisa de uma página
 - Arquivos de publicação: `index.html`, `css/styles.css`, `js/i18n.js`, `i18n/pt-BR.json`, `i18n/en.json`, `robots.txt`, `sitemap.xml` e `.nojekyll`.
 - Acessibilidade e SEO mínimos: skip link, landmarks, hierarquia de títulos, foco visível, contraste, alvos de toque, viewport, `prefers-reduced-motion`, title, description, Open Graph e JSON-LD `Person`.
 - Conteúdo limitado aos fatos autorizados: apresentação, cinco experiências, três repositórios, formação, e-mail, LinkedIn e GitHub.
-- Fora da página: endereço de rua, telefone, WhatsApp, URL canônica, `og:image` e qualquer host inventado (`github.io` ou similar).
+- Fora da página: endereço de rua, telefone, WhatsApp e `og:image`. A URL pública é `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`.
 
 ## Capabilities
 
@@ -25,5 +25,5 @@ O repositório público só tem um README. Felipe Jhordan precisa de uma página
 ## Impact
 
 - Arquivos novos na raiz e em `css/`. Nenhuma dependência de build, API ou framework.
-- O site ainda não está publicado. `robots.txt` aponta o sitemap por caminho relativo. JSON-LD usa `https://github.com/FelipeJhordan` como `url`.
-- Sem alteração de comportamento em `main` até o merge do pull request em `develop`.
+- O site é publicado por GitHub Actions a partir de `main`. `robots.txt` e o sitemap usam a URL do Pages. JSON-LD usa `https://github.com/FelipeJhordan` como `url` da pessoa.
+- Sem alteração de comportamento em `main` até o merge do pull request.
