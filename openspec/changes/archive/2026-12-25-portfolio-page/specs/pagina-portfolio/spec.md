@@ -7,20 +7,26 @@ A página pública apresenta Felipe Jhordan em uma única tela estática, só co
 ## ADDED Requirements
 
 ### Requirement: Página estática
-A página SHALL ser HTML e CSS, sem JavaScript executável e sem framework. O único `script` SHALL ser JSON-LD com `type="application/ld+json"`. Os caminhos de asset SHALL ser relativos.
+A página SHALL ser HTML e CSS, sem framework. O texto visível SHALL ficar em `i18n/pt-BR.json` e `i18n/en.json`. O único script executável SHALL ser `js/i18n.js`. O JSON-LD SHALL continuar em `script` com `type="application/ld+json"`. Os caminhos de asset SHALL ser relativos.
 
-#### Scenario: Documento sem script executável
+#### Scenario: Documento sem framework
 - **WHEN** o visitante abre `index.html`
-- **THEN** não há `script` executável nem dependência de framework
-- **AND** o único `script` tem `type="application/ld+json"`
-- **AND** a folha de estilo é referenciada por caminho relativo
+- **THEN** não há framework
+- **AND** o script executável é só `js/i18n.js`
+- **AND** existe um `script` com `type="application/ld+json"`
+- **AND** a folha de estilo e os JSON de idioma são referenciados por caminho relativo
 
 ### Requirement: Idioma
-O documento SHALL declarar o idioma `pt-BR`.
+O documento SHALL abrir em `pt-BR`. Um controle SHALL trocar o texto visível para inglês e de volta para português, e SHALL atualizar `lang`.
 
-#### Scenario: Atributo lang
-- **WHEN** o elemento raiz é lido
-- **THEN** `html` tem `lang` igual a `pt-BR`
+#### Scenario: Idioma inicial
+- **WHEN** o visitante abre a página sem uma escolha guardada
+- **THEN** `html` tem `lang` igual a `pt-BR` e o texto visível está em português
+
+#### Scenario: Troca para inglês
+- **WHEN** o visitante aciona o controle de inglês
+- **THEN** o texto visível passa a ser o de `i18n/en.json`
+- **AND** `html` tem `lang` igual a `en`
 
 ### Requirement: Largura mínima
 A página SHALL ser legível a partir de 320px, sem rolagem horizontal.
@@ -105,21 +111,22 @@ O documento SHALL ter `title` e `meta name="description"`.
 - **WHEN** o `head` é lido
 - **THEN** existem `title` e `meta name="description"`
 
-### Requirement: Open Graph sem mídia inventada
-O documento SHALL incluir `og:title`, `og:description`, `og:type` igual a `website` e `og:locale` igual a `pt_BR`. A página MUST NOT incluir `og:image` nem URL canônica.
+### Requirement: Open Graph e URL canônica
+O documento SHALL incluir `og:title`, `og:description`, `og:type` igual a `website`, `og:locale` igual a `pt_BR`, `og:url` e `link rel="canonical"`. `og:url` e o canônico SHALL ser `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`, com a barra final. A página MUST NOT incluir `og:image`. Os assets MUST NOT usar caminho absoluto na raiz nem `base href`.
 
-#### Scenario: Campos Open Graph
-- **WHEN** as meta properties são lidas
-- **THEN** título, descrição, tipo `website` e locale `pt_BR` estão presentes
-- **AND** não há `og:image` nem `link rel="canonical"`
+#### Scenario: Campos Open Graph e canônico
+- **WHEN** as meta properties e os links do `head` são lidos
+- **THEN** título, descrição, tipo `website`, locale `pt_BR`, `og:url` e `link rel="canonical"` estão presentes
+- **AND** `og:url` e o canônico são `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`
+- **AND** não há `og:image` nem `base href`
 
 ### Requirement: JSON-LD da pessoa
-O JSON-LD SHALL ser `Person` e SHALL usar só os fatos autorizados. `address` SHALL ter cidade e região. `url` e o perfil em `sameAs` SHALL ser `https://github.com/FelipeJhordan`. A página MUST NOT inventar host `github.io`.
+O JSON-LD SHALL ser `Person` e SHALL usar só os fatos autorizados. `address` SHALL ter cidade e região. `url` e o perfil em `sameAs` SHALL ser `https://github.com/FelipeJhordan`. A página MUST NOT publicar rua nem telefone no JSON-LD. O host da página é `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/` e MUST NOT substituir a `url` da pessoa.
 
 #### Scenario: Dados estruturados
 - **WHEN** o JSON-LD é lido
 - **THEN** o tipo é `Person`, o endereço não tem rua e `url` é o perfil do GitHub
-- **AND** não há URL em `github.io`
+- **AND** não há telefone nem rua
 
 ### Requirement: Arquivos estáticos
 A entrega SHALL incluir `index.html`, `css/styles.css`, `robots.txt`, `sitemap.xml` e `.nojekyll`.
@@ -129,11 +136,21 @@ A entrega SHALL incluir `index.html`, `css/styles.css`, `robots.txt`, `sitemap.x
 - **THEN** esses cinco caminhos existem
 
 ### Requirement: Robots e sitemap
-`robots.txt` SHALL permitir `/` e SHALL apontar o sitemap por caminho relativo. O sitemap MUST NOT inventar um host público.
+`robots.txt` SHALL permitir `/`. A linha `Sitemap` SHALL ser `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`, com a barra final. O `loc` do sitemap SHALL ser essa mesma URL.
 
-#### Scenario: Nota relativa
-- **WHEN** um robô lê `robots.txt`
-- **THEN** `/` está permitido e a referência ao sitemap é relativa
+#### Scenario: URL pública
+- **WHEN** um robô lê `robots.txt` e `sitemap.xml`
+- **THEN** `/` está permitido
+- **AND** a linha `Sitemap` e o `loc` são `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`
+
+### Requirement: GitHub Pages
+O site SHALL ser publicado por GitHub Actions em `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`. O workflow SHALL copiar só os arquivos públicos para `_site`, incluindo `js/`, `i18n/` e `.nojekyll`. O artefato MUST NOT incluir `openspec/` nem `.github/`. A publicação MUST NOT usar domínio próprio nem arquivo `CNAME`.
+
+#### Scenario: Pasta publicada
+- **WHEN** o workflow monta `_site`
+- **THEN** a pasta contém `index.html`, `css/`, `js/`, `i18n/`, `sitemap.xml`, `robots.txt` e `.nojekyll`
+- **AND** `openspec/` e `.github/` ficam de fora
+- **AND** não existe `CNAME`
 
 ### Requirement: Identidade
 A página SHALL mostrar Felipe Jhordan, o papel Desenvolvedor full-stack pleno, Uberaba, Minas Gerais, Brasil, trabalho remoto, o e-mail felipejordan.alves@gmail.com, o LinkedIn `https://www.linkedin.com/in/felipejhordanalves/` e o GitHub `https://github.com/FelipeJhordan`.

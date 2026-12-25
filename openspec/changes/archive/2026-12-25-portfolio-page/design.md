@@ -14,7 +14,7 @@ O repositório está no commit inicial: `README.md` e, nesta change, o OpenSpec.
 
 **Non-Goals:**
 
-- Publicar o site, escolher domínio ou preencher `canonical` e `og:image`.
+- Escolher um domínio próprio ou preencher `og:image`.
 - Trazer rua, telefone, WhatsApp, estágios excluídos ou repositórios de curso.
 - Adicionar tema escuro, barra lateral de currículo ou o visual antigo de editor.
 
@@ -26,11 +26,11 @@ A primeira versão usava uma coluna de 40rem, pílulas e uma faixa verde no topo
 
 Alternativa considerada: manter a coluna de 40rem e só aumentar o título. Foi descartada porque o recrutador ainda veria um texto estilizado.
 
-### Sem movimento
+### Movimento curto
 
-Não há animação nem transição. `@media (prefers-reduced-motion: reduce)` ainda zera `animation`, `transition` e `scroll-behavior`, para o caso de um ajuste futuro.
+A entrada das seções sobe alguns pixels. O cartão desloca 4px no hover. `@media (prefers-reduced-motion: reduce)` zera `animation`, `transition` e `scroll-behavior`.
 
-Alternativa considerada: um fade curto na entrada. Foi descartada porque a spec prefere página sem movimento.
+Alternativa considerada: animação contínua. Foi descartada para a página continuar sóbria.
 
 ### Três cards, um por repositório
 
@@ -48,17 +48,21 @@ O par texto/fundo fica acima de 4.5:1. O título, maior, fica acima de 3:1. O in
 
 Alternativa considerada: cinza médio para o texto secundário. Foi descartada pelo risco de cair abaixo de 4.5:1.
 
-### JSON-LD num script que não executa
+### Texto nos JSON de idioma
 
-O pedido pede página sem JavaScript e, ao mesmo tempo, JSON-LD. O bloco usa `script type="application/ld+json"`. O navegador não executa esse tipo. Não há outro `script`, nem `src`, nem handler de evento.
+O dono pediu o texto fora do HTML e um botão português/inglês. Os catálogos são `i18n/pt-BR.json` e `i18n/en.json`. `js/i18n.js` só escolhe um catálogo e preenche a página. Não há chamada a um modelo na hora do clique. O padrão é `pt-BR`. A escolha fica em `localStorage`.
 
-### SEO sem host inventado
+O JSON-LD continua em `script type="application/ld+json"`. O navegador não executa esse tipo. O HTML guarda o português nos nós que o script reescreve, para o título e a abertura existirem antes do fetch.
 
-`title`, `description` e Open Graph usam o nome e o papel. Não há `og:image` nem `link rel="canonical"`.
+### URL pública conhecida
 
-JSON-LD `Person`: `name`, `jobTitle`, `email`, `description` da abertura, `url` `https://github.com/FelipeJhordan`, `sameAs` com GitHub e LinkedIn, `address` só com `addressLocality` Uberaba e `addressRegion` Minas Gerais, e `alumniOf` com as duas escolas. Sem `streetAddress`, telefone ou URL `github.io`.
+`title`, `description` e Open Graph usam o nome e o papel. `og:url` e `link rel="canonical"` são `https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/`, com barra final. Não há `og:image` nem `base href`. Os assets continuam relativos.
 
-`robots.txt` permite `/` e usa `Sitemap: sitemap.xml`. O `sitemap.xml` comenta a ausência de host e usa `<loc>/</loc>`.
+JSON-LD `Person`: `name`, `jobTitle`, `email`, `description` da abertura, `url` `https://github.com/FelipeJhordan`, `sameAs` com GitHub e LinkedIn, `address` só com `addressLocality` Uberaba e `addressRegion` Minas Gerais, e `alumniOf` com as duas escolas. Sem `streetAddress` ou telefone. A `url` da pessoa não vira o host do Pages.
+
+`robots.txt` permite `/` e a linha `Sitemap` é essa URL. O `sitemap.xml` usa o mesmo valor em `<loc>`.
+
+O workflow `.github/workflows/pages.yml` publica a partir de `main`. Ele copia `index.html`, `css/`, `js/`, `i18n/`, `robots.txt`, `sitemap.xml` e `.nojekyll` para `_site`. `openspec/` e `.github/` ficam de fora.
 
 ### Arquivos
 
@@ -68,17 +72,17 @@ O skip link aponta para `main id="conteudo"`. A `nav` tem `aria-label="Seções 
 
 ## Risks / Trade-offs
 
-- [Sitemap com `<loc>/</loc>` não é absoluto] → Não inventar host. Trocar o `loc` quando existir URL pública.
+- [O host do Pages é o projeto no GitHub] → A URL já existe e está no canônico. Um domínio próprio troca `og:url`, o canônico, o sitemap e o `robots.txt` juntos.
 - [Contraste do destaque] → O destaque é verde escuro sobre o fundo claro, no texto e no contorno, não um verde claro sobre creme.
 - [URL longa no card do Magalu] → `overflow-wrap: anywhere` e alvo com padding.
-- [`.nojekyll` não publica o site] → Só evita Jekyll se alguém publicar depois. Esta change não faz deploy.
+- [`.nojekyll` não escolhe o host] → Ele só impede o Jekyll de processar a página. Quem publica é o workflow.
 
 ## Migration Plan
 
-1. A página entra em `feature/portfolio-page`, com pull request para `develop`.
-2. Não há merge nesta change e não há deploy.
-3. Rollback: fechar o pull request sem merge. `main` não muda.
+1. A página entra em `feat/portfolio-i18n`, com pull request para `main`.
+2. O merge em `main` dispara o workflow de GitHub Pages.
+3. Rollback: reverter o merge. O deploy anterior do Pages permanece até um novo push em `main`.
 
 ## Open Questions
 
-Nenhuma. A URL pública fica de fora até existir um host de verdade.
+Nenhuma. A URL pública é a do GitHub Pages deste repositório.
