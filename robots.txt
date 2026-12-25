@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/
