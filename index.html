@@ -4,101 +4,516 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Felipe Jhordan — Desenvolvedor full-stack pleno</title>
-  <meta name="description" content="Felipe Jhordan, desenvolvedor full-stack pleno em Uberaba. Atua na LuizaLabs em fulfillment, com Java, Node.js e React.">
+  <meta name="description" content="Felipe Jhordan, desenvolvedor full-stack pleno em Uberaba. Atua na LuizaLabs, na Squad Experiência Fulfillment, com Java, Node.js e React.">
   <meta property="og:title" content="Felipe Jhordan — Desenvolvedor full-stack pleno">
-  <meta property="og:description" content="Felipe Jhordan, desenvolvedor full-stack pleno em Uberaba. Atua na LuizaLabs em fulfillment, com Java, Node.js e React.">
+  <meta property="og:description" content="Felipe Jhordan, desenvolvedor full-stack pleno em Uberaba. Atua na LuizaLabs, na Squad Experiência Fulfillment, com Java, Node.js e React.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/">
   <link rel="canonical" href="https://felipejhordan.github.io/portifolio-felipe-jhordan-maciel-alves/">
-  <meta name="theme-color" content="#07060f">
+  <meta name="theme-color" content="#111214">
+  <script>
+    (function () {
+      var t = "dark";
+      try {
+        var s = localStorage.getItem("portfolio-theme");
+        if (s === "light" || s === "dark") t = s;
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute("content", t === "light" ? "#f6f5f1" : "#111214");
+    }());
+  </script>
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json" id="person-ld">
-    {"@context":"https://schema.org","@type":"Person","name":"Felipe Jhordan","jobTitle":"Desenvolvedor full-stack pleno","description":"Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. Back-end em Java e Node.js, interface em React.","email":"felipejordan.alves@gmail.com","url":"https://github.com/FelipeJhordan","address":{"@type":"PostalAddress","addressLocality":"Uberaba","addressRegion":"Minas Gerais"},"sameAs":["https://github.com/FelipeJhordan","https://www.linkedin.com/in/felipejhordanalves/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Instituto Federal do Triângulo Mineiro"},{"@type":"CollegeOrUniversity","name":"UFTM"}],"worksFor":{"@type":"Organization","name":"LuizaLabs"}}
+    {"@context":"https://schema.org","@type":"Person","name":"Felipe Jhordan","jobTitle":"Desenvolvedor full-stack pleno","description":"Desenvolvedor full-stack pleno na LuizaLabs, na Squad Experiência Fulfillment. Back-end em Java e Node.js, interface em React.","email":"felipejordan.alves@gmail.com","url":"https://github.com/FelipeJhordan","address":{"@type":"PostalAddress","addressLocality":"Uberaba","addressRegion":"Minas Gerais"},"sameAs":["https://github.com/FelipeJhordan","https://www.linkedin.com/in/felipejhordanalves/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Instituto Federal do Triângulo Mineiro"},{"@type":"CollegeOrUniversity","name":"UFTM"}],"worksFor":{"@type":"Organization","name":"LuizaLabs"}}
   </script>
   <script src="js/i18n.js" defer></script>
+  <script src="js/explore.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <header class="bar">
-    <a class="brand" href="#sobre">
-      <span class="brand-mark" aria-hidden="true">FJ</span>
-      Felipe Jhordan
-    </a>
-    <div class="lang" role="group" data-lang-group aria-label="Idioma">
-      <button type="button" data-set-lang="pt-BR" aria-pressed="true">PT</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
-    <nav aria-label="Seções da página">
-      <ul>
-        <li><a href="#sobre" data-nav="about">Sobre</a></li>
-        <li><a href="#tecnologias" data-nav="stack">Tecnologias</a></li>
-        <li><a href="#experiencia" data-nav="experience">Experiência</a></li>
-        <li><a href="#projetos" data-nav="projects">Projetos</a></li>
-        <li><a href="#formacao" data-nav="education">Formação</a></li>
-        <li><a href="#estudos" data-nav="studies">Estudos</a></li>
-        <li><a href="#contato" data-nav="contact">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main id="conteudo" tabindex="-1">
-    <noscript><p class="noscript">Ative o JavaScript para ler esta página. E-mail: <a href="mailto:felipejordan.alves@gmail.com">felipejordan.alves@gmail.com</a></p></noscript>
-    <section class="hero" id="sobre" aria-labelledby="nome">
-      <p class="mono" aria-hidden="true">FJ</p>
-      <p class="where"><span class="dot" aria-hidden="true"></span><span class="place">Uberaba, Minas Gerais, Brasil. Trabalho remoto.</span></p>
-      <h1 id="nome">Felipe Jhordan</h1>
-      <p class="role">Desenvolvedor full-stack pleno</p>
-      <p class="lede" data-i18n="lede">Desenvolvedor full-stack pleno na LuizaLabs, em sistemas de fulfillment. No sortimento, o back-end é Java e Spring. No abastecimento, Node.js. A interface é React.</p>
-      <p class="cta">
-        <a class="pill" href="#projetos"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><path d="M4.25 7.75h5.25l1.75 2h8.5v9.5h-15.5Z"/></svg><span data-i18n="cta-projects">Projetos</span></a>
-        <a class="ghost" href="#contato"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><path d="M4.25 7h15.5v11.25h-15.5ZM4.25 7.85 12 13.15 19.75 7.85"/></svg><span data-i18n="cta-contact">Contato</span></a>
-      </p>
-    </section>
-    <section id="tecnologias" aria-labelledby="titulo-tecnologias">
-      <p class="index">01</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 4.25 19.75 8.25 12 12.25 4.25 8.25ZM4.25 12 12 16 19.75 12M4.25 15.75 12 19.75 19.75 15.75"/></svg></span>
-      <h2 id="titulo-tecnologias" data-i18n="stack">Tecnologias</h2>
-      <ul class="chips" data-stack></ul>
-    </section>
-    <section id="experiencia" aria-labelledby="titulo-experiencia">
-      <p class="index">02</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M9 7.25V6.5A1.25 1.25 0 0 1 10.25 5.25h3.5A1.25 1.25 0 0 1 15 6.5v.75M4.5 7.25h15v12h-15ZM4.5 12h15"/></svg></span>
-      <h2 id="titulo-experiencia" data-i18n="experience">Experiência</h2>
-      <div class="jobs" data-jobs></div>
-    </section>
-    <section id="projetos" aria-labelledby="titulo-projetos">
-      <p class="index">03</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M4.25 7.75h5.25l1.75 2h8.5v9.5h-15.5Z"/></svg></span>
-      <h2 id="titulo-projetos" data-i18n="projects">Projetos</h2>
-      <div class="window">
-        <div class="chrome">
-          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="file">repositorios.txt</span>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-initials">FJ</span>
+        <span class="brand-sub" data-i18n="brandSub">/ FULL-STACK</span>
+      </a>
+
+      <nav class="topnav" aria-label="Seções da página">
+        <ul>
+          <li>
+            <a href="#sobre" class="roll-link">
+              <span class="roll-track">
+                <span data-nav="about">Sobre</span>
+                <span aria-hidden="true" data-nav-clone="about">Sobre</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#experiencia" class="roll-link">
+              <span class="roll-track">
+                <span data-nav="career">Carreira</span>
+                <span aria-hidden="true" data-nav-clone="career">Carreira</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#projetos" class="roll-link">
+              <span class="roll-track">
+                <span data-nav="work">Projetos</span>
+                <span aria-hidden="true" data-nav-clone="work">Projetos</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#tecnologias" class="roll-link">
+              <span class="roll-track">
+                <span data-nav="stack">Tecnologias</span>
+                <span aria-hidden="true" data-nav-clone="stack">Tecnologias</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#contato" class="roll-link">
+              <span class="roll-track">
+                <span data-nav="contact">Contato</span>
+                <span aria-hidden="true" data-nav-clone="contact">Contato</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="topbar-controls">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Ativar tema claro">
+          <span class="theme-icons" aria-hidden="true">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2"/>
+              <path d="M12 20v2"/>
+              <path d="m4.93 4.93 1.41 1.41"/>
+              <path d="m17.66 17.66 1.41 1.41"/>
+              <path d="M2 12h2"/>
+              <path d="M20 12h2"/>
+              <path d="m6.34 17.66-1.41 1.41"/>
+              <path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </span>
+          <span class="theme-label" data-theme-label>Claro</span>
+        </button>
+
+        <div class="lang-switch" role="group" data-lang-group aria-label="Idioma">
+          <button type="button" data-set-lang="pt-BR" aria-pressed="true">PT</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
         </div>
-        <div class="cards" data-projects></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="social-rail" data-social-rail aria-label="Links diretos">
+    <span class="rail-line rail-line-top" aria-hidden="true"></span>
+    <a href="https://github.com/FelipeJhordan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+        <path d="M9 18c-4.51 2-5-2-7-2"/>
+      </svg>
+    </a>
+    <a href="https://www.linkedin.com/in/felipejhordanalves/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+        <rect width="4" height="12" x="2" y="9"/>
+        <circle cx="4" cy="4" r="2"/>
+      </svg>
+    </a>
+    <a href="mailto:felipejordan.alves@gmail.com" aria-label="E-mail">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect width="20" height="16" x="2" y="4" rx="2"/>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+      </svg>
+    </a>
+    <a data-whatsapp href="https://wa.me/5534996535688?text=Ol%C3%A1%20Felipe%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 21l1.7-4.1A8.5 8.5 0 1 1 7.2 19L3 21z"/>
+        <path d="M8.7 9.6c.35 2.5 2.3 4.3 4.8 4.6"/>
+      </svg>
+    </a>
+    <span class="rail-line rail-line-bottom" aria-hidden="true"></span>
+  </div>
+
+  <main id="conteudo" tabindex="-1">
+    <noscript>
+      <p class="noscript">Ative o JavaScript para usar os recursos interativos desta página. E-mail: <a href="mailto:felipejordan.alves@gmail.com">felipejordan.alves@gmail.com</a></p>
+    </noscript>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="nome">
+      <div class="ambient ambient-teal" aria-hidden="true"></div>
+      <div class="ambient ambient-indigo" aria-hidden="true"></div>
+
+      <div class="container-wide hero-grid">
+        <div class="hero-copy">
+          <p class="hero-greeting" data-i18n="greeting">Olá! Eu sou</p>
+          <h1 id="nome" class="hero-name">
+            <span class="name-first" data-i18n="firstName">FELIPE</span><br>
+            <span class="name-last" data-i18n="lastName">JHORDAN</span>
+          </h1>
+          <div class="hero-role-block">
+            <p class="hero-role" data-i18n="role">Desenvolvedor full-stack pleno</p>
+            <p class="hero-meta">
+              <span class="teal-text" data-i18n="heroCompany">LuizaLabs</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span data-i18n="heroContext">Squad Experiência Fulfillment</span>
+              <span class="dot-sep" aria-hidden="true">·</span>
+              <span class="place" data-i18n="place">Uberaba, Minas Gerais, Brasil. Trabalho remoto.</span>
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#projetos">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/>
+              </svg>
+              <span data-i18n="cta-projects">Ver projetos</span>
+            </a>
+            <a class="btn-inline" href="#contato">
+              <span data-i18n="cta-contact">Entrar em contato</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo-col">
+          <figure class="hero-portrait">
+            <img src="img/felipe.jpg" alt="Foto de Felipe Jhordan" width="460" height="460" data-photo-alt>
+            <div class="portrait-fade" aria-hidden="true"></div>
+          </figure>
+        </div>
       </div>
     </section>
-    <section id="formacao" aria-labelledby="titulo-formacao">
-      <p class="index">04</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 6.25C10.15 5 7.7 4.6 4.5 5.1V17.6c3-.45 5.45-.05 7.5 1.35 2.05-1.4 4.5-1.8 7.5-1.35V5.1C16.3 4.6 13.85 5 12 6.25ZM12 6.25V18.95"/></svg></span>
-      <h2 id="titulo-formacao" data-i18n="education">Formação</h2>
-      <div class="courses" data-education></div>
+
+    <!-- CHAT BAR / EXPANDABLE Q&A -->
+    <div class="chat-zone container-mid">
+      <button type="button" class="chat-trigger" data-chat-open aria-expanded="false" aria-controls="chat-drawer">
+        <span class="chat-trigger-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+          </svg>
+        </span>
+        <span class="chat-trigger-text" data-i18n="askBarPrompt">Pergunte sobre minha experiência, tecnologias, projetos ou estudos...</span>
+        <span class="chat-trigger-badge" data-i18n="askBarBtn">Chat</span>
+      </button>
+
+      <div id="chat-drawer" class="chat-panel" data-chat-panel hidden>
+        <div class="chat-header">
+          <div class="chat-header-left">
+            <span class="chat-avatar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+              </svg>
+            </span>
+            <div>
+              <p class="chat-title" data-i18n="chatTitle">Chat comigo</p>
+              <p class="chat-subtitle" data-i18n="chatSubtitle">Respostas baseadas no que está publicado nesta página</p>
+            </div>
+          </div>
+          <span class="chat-live-dot" aria-hidden="true"></span>
+          <button type="button" class="chat-close" data-chat-close aria-label="Fechar chat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 14 10 14 10 20"/>
+              <polyline points="20 10 14 10 14 4"/>
+              <line x1="14" x2="21" y1="10" y2="3"/>
+              <line x1="3" x2="10" y1="21" y2="14"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="chat-body">
+          <div class="chat-welcome" data-chat-welcome>
+            <span class="chat-welcome-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+              </svg>
+            </span>
+            <p class="chat-welcome-title" data-i18n="chatWelcomeTitle">Olá!</p>
+            <p class="chat-welcome-copy" data-i18n="chatWelcomeBody">Escolha um tópico abaixo ou digite uma pergunta sobre experiência, tecnologias, projetos, formação ou estudos.</p>
+          </div>
+
+          <div class="ask-suggestions" data-ask-suggestions></div>
+
+          <div class="chat-exchange" data-chat-exchange hidden>
+            <p class="chat-bubble chat-bubble-user" data-chat-question></p>
+            <p class="chat-bubble chat-bubble-bot" data-ask-answer role="status"></p>
+          </div>
+        </div>
+
+        <form class="ask-form" data-ask-form>
+          <label class="sr-only" for="pergunta" data-i18n="askLabel">Pergunte sobre o que está nesta página</label>
+          <input id="pergunta" class="ask-input" name="q" type="text" autocomplete="off" placeholder="Digite sua pergunta..." data-ask-input>
+          <button class="ask-submit" type="submit">
+            <span data-i18n="askSend">Enviar</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4Z"/>
+              <path d="M22 2 11 13"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-sky">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="2" x2="22" y1="12" y2="12"/>
+          <line x1="12" x2="12" y1="2" y2="22"/>
+          <path d="m20 16-4-4 4-4"/>
+          <path d="m4 8 4 4-4 4"/>
+          <path d="m16 4-4 4-4-4"/>
+          <path d="m8 20 4-4 4 4"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- ABOUT (#sobre) -->
+    <section class="sec reveal" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container-narrow">
+        <p class="eyebrow" data-i18n="aboutEyebrow">Sobre mim</p>
+        <h2 class="sr-only" id="titulo-sobre" data-i18n="about">Sobre</h2>
+        <div class="about-prose" data-about-prose>
+          <p class="about-lead" data-i18n="lede">Desenvolvedor full-stack pleno na LuizaLabs, na Squad Experiência Fulfillment. No sortimento, o back-end é Java e Spring. No abastecimento, Node.js. A interface é React.</p>
+        </div>
+      </div>
     </section>
-    <section id="estudos" aria-labelledby="titulo-estudos">
-      <p class="index">05</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M12 3.5 13.45 9.35 19.5 12 13.45 14.65 12 20.5 10.55 14.65 4.5 12 10.55 9.35Z"/></svg></span>
-      <h2 id="titulo-estudos" data-i18n="studies">Estudos</h2>
-      <ul class="quiet" data-studies></ul>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-coral">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+          <polyline points="2 17 12 22 22 17"/>
+          <polyline points="2 12 12 17 22 12"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- WHAT I DO (#atuacao) -->
+    <section class="sec reveal" id="atuacao" aria-labelledby="titulo-atuacao">
+      <div class="container-wide what-grid">
+        <div class="what-heading-col">
+          <h2 id="titulo-atuacao" class="what-title">
+            <span data-i18n="whatL1Strong">O</span><span class="muted-word" data-i18n="whatL1Muted"> QUE</span><br>
+            <span data-i18n="whatL2Strong">EU</span><span class="teal-text" data-i18n="whatL2Accent"> FAÇO</span>
+          </h2>
+        </div>
+        <div class="what-accordion" data-lanes></div>
+      </div>
     </section>
-    <section id="contato" aria-labelledby="titulo-contato">
-      <p class="index">06</p>
-      <span class="icon-badge" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M4.25 7h15.5v11.25h-15.5ZM4.25 7.85 12 13.15 19.75 7.85"/></svg></span>
-      <h2 id="titulo-contato" data-i18n="contact">Contato</h2>
-      <ul class="contact" data-contacts></ul>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-blue">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="18" r="3"/>
+          <circle cx="6" cy="6" r="3"/>
+          <path d="M13 6h3a2 2 0 0 1 2 2v7"/>
+          <line x1="6" x2="6" y1="9" y2="21"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- END-TO-END REQUEST LIFECYCLE (#arquitetura) -->
+    <section class="sec reveal" id="arquitetura" aria-labelledby="titulo-arquitetura">
+      <div class="container-wide">
+        <p class="eyebrow" data-i18n="lifecycleEyebrow">Ponta a ponta</p>
+        <h2 id="titulo-arquitetura" class="sec-title" data-i18n="layersTitle">Da tela à operação</h2>
+        <p class="sec-subtitle" data-i18n="layersHint">Cada camada entre a interface e o monitoramento. Clique para ver o que eu faço nela.</p>
+
+        <div class="lifecycle-grid">
+          <div class="funnel-stack" data-layers></div>
+          <div class="layer-card">
+            <div class="layer-card-head">
+              <span class="icon-chip" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="3" rx="2"/>
+                  <path d="M3 9h18"/>
+                  <path d="M9 21V9"/>
+                </svg>
+              </span>
+              <h3 class="layer-card-title" data-layer-heading>Interface · React e Angular</h3>
+            </div>
+            <p class="layer-card-body" data-layer-detail>Microfrontends em React e TypeScript.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-cyan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- CAREER & EXPERIENCE (#experiencia) + EDUCATION (#formacao) -->
+    <section class="sec reveal" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container-mid">
+        <h2 id="titulo-experiencia" class="career-title">
+          <span data-i18n="careerHeadingTop">Minha carreira</span> <span class="teal-text">&amp;</span><br>
+          <span data-i18n="careerHeadingBottom">experiência</span>
+        </h2>
+
+        <div class="timeline" data-jobs></div>
+
+        <div class="education-block" id="formacao">
+          <p class="eyebrow" data-i18n="educationEyebrow">Formação acadêmica</p>
+          <h3 class="edu-section-title" data-i18n="education">Formação</h3>
+          <div class="edu-grid" data-education></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MY WORK / PROJECTS (#projetos) -->
+    <section class="sec reveal" id="projetos" aria-labelledby="titulo-projetos">
+      <div class="container-wide">
+        <h2 id="titulo-projetos" class="career-title">
+          <span data-i18n="workHeadingPrefix">Meus</span> <span class="teal-text" data-i18n="workHeadingAccent">Projetos</span>
+        </h2>
+
+        <div class="work-stage" data-projects></div>
+
+        <div class="work-controls" data-stepper>
+          <button type="button" class="step-arrow" data-step="prev" aria-label="Projeto anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"/>
+            </svg>
+          </button>
+          <div class="step-dots" data-step-dots></div>
+          <button type="button" class="step-arrow" data-step="next" aria-label="Próximo projeto">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-teal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"/>
+          <polyline points="8 6 2 12 8 18"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- TECHNOLOGIES (#tecnologias) -->
+    <section class="sec reveal" id="tecnologias" aria-labelledby="titulo-tecnologias">
+      <div class="container-wide">
+        <p class="eyebrow" data-i18n="stackEyebrow">Tecnologias</p>
+        <h2 id="titulo-tecnologias" class="sec-title" data-i18n="stack">Profundidade na prática</h2>
+        <p class="sec-subtitle" data-i18n="stackSubtitle">As tecnologias principais que uso no dia a dia.</p>
+
+        <div class="stack-grid" data-stack-groups></div>
+        <ul class="sr-only" data-stack></ul>
+      </div>
+    </section>
+
+    <!-- HOW I BUILD NOW & STUDIES (#estudos) -->
+    <section class="sec reveal" id="estudos" aria-labelledby="titulo-estudos">
+      <div class="container-wide">
+        <p class="eyebrow" data-i18n="aiEyebrow">Fluxo com Agentes &amp; SDD</p>
+        <h2 id="titulo-estudos" class="sec-title" data-i18n="aiTitle">Como construo hoje</h2>
+        <p class="sec-subtitle" data-i18n="aiSubtitle">Estudo orquestração, agentes, Orca, OpenSpec e SDD, e uso isso ativamente no trabalho.</p>
+
+        <div class="ai-grid" data-ai-cards></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SPEC FIRST VS CODE FIRST (#pratica) -->
+    <section class="sec reveal" id="pratica" aria-labelledby="titulo-pratica">
+      <div class="container-wide">
+        <p class="eyebrow" data-i18n="flowEyebrow">Interativo</p>
+        <h2 id="titulo-pratica" class="sec-title" data-i18n="flowTitle">Spec primeiro vs Código primeiro</h2>
+        <p class="sec-subtitle" data-i18n="flowHint">Veja a diferença de como uma mudança atravessa cada etapa.</p>
+
+        <div class="workbench">
+          <div class="mode-cards" data-modes></div>
+          <div class="stage-grid" data-flow></div>
+          <p class="workbench-note">
+            <strong data-i18n="flowKeyLabel">Diferença na prática:</strong>
+            <span data-flow-note></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-indigo is-tilted">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 7v14"/>
+          <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- CONTINUOUS LEARNING CARDS -->
+    <section class="sec reveal" aria-labelledby="titulo-leituras">
+      <div class="container-wide">
+        <p class="eyebrow" data-i18n="studiesEyebrow">Estudos contínuos</p>
+        <h2 id="titulo-leituras" class="sec-title" data-i18n="studies">O que aprofundo nos estudos</h2>
+
+        <div class="study-grid" data-study-cards></div>
+        <ul class="sr-only" data-studies></ul>
+      </div>
+    </section>
+
+    <div class="sec-divider" aria-hidden="true">
+      <span class="divider-badge tone-steel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="12" cy="5" rx="9" ry="3"/>
+          <path d="M3 5V19A9 3 0 0 0 21 19V5"/>
+          <path d="M3 12A9 3 0 0 0 21 12"/>
+        </svg>
+      </span>
+    </div>
+
+    <!-- CONTACT (#contato) -->
+    <section class="sec reveal" id="contato" aria-labelledby="titulo-contato">
+      <div class="container-mid">
+        <p class="eyebrow" data-i18n="contactEyebrow">Contato</p>
+        <h2 class="sr-only" id="titulo-contato" data-i18n="contact">Contato</h2>
+
+        <div class="contact-grid">
+          <div class="contact-col">
+            <h3 class="contact-heading" data-i18n="contactEmailHeading">E-mail</h3>
+            <a class="contact-link" href="mailto:felipejordan.alves@gmail.com">felipejordan.alves@gmail.com</a>
+          </div>
+
+          <div class="contact-col">
+            <h3 class="contact-heading" data-i18n="contactSocialHeading">Redes</h3>
+            <ul class="contact-list" data-contacts></ul>
+          </div>
+
+          <div class="contact-col">
+            <h3 class="contact-heading" data-i18n="contactLocationHeading">Localização</h3>
+            <p class="contact-place" data-i18n="placeFooter">Uberaba, Minas Gerais, Brasil. Trabalho remoto.</p>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer>
-    <p class="footer-note" data-i18n="footer">Felipe Jhordan · Uberaba, Minas Gerais</p>
+
+  <footer class="site-footer">
+    <div class="container-mid footer-inner">
+      <p class="footer-note" data-i18n="footer">Felipe Jhordan · Uberaba, Minas Gerais</p>
+      <p class="footer-year" data-i18n="footerYear">© 2026</p>
+    </div>
   </footer>
 </body>
 </html>

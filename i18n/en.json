@@ -2,112 +2,172 @@
   "lang": "en",
   "locale": "en_US",
   "metaTitle": "Felipe Jhordan — Mid-level full-stack developer",
-  "metaDescription": "Felipe Jhordan, a mid-level full-stack developer in Uberaba. He works at LuizaLabs on fulfillment, with Java, Node.js, and React.",
+  "metaDescription": "Felipe Jhordan, a mid-level full-stack developer in Uberaba. He works at LuizaLabs on the Fulfillment Experience Squad, with Java, Node.js, and React.",
   "skip": "Skip to content",
-  "place": "Uberaba, Minas Gerais, Brazil. Remote work.",
+  "brandSub": "/ FULL-STACK",
+  "photoAlt": "Photo of Felipe Jhordan",
+  "greeting": "Hello! I'm",
   "name": "Felipe Jhordan",
+  "firstName": "FELIPE",
+  "lastName": "JHORDAN",
   "role": "Mid-level full-stack developer",
+  "heroCompany": "LuizaLabs",
+  "heroContext": "Fulfillment Experience Squad",
+  "place": "Uberaba, Minas Gerais, Brazil. Remote work.",
   "navLabel": "Page sections",
+  "socialRailLabel": "Direct links",
   "langLabel": "Language",
+  "themeToLight": "Switch to light theme",
+  "themeToDark": "Switch to dark theme",
+  "themeLightShort": "Light",
+  "themeDarkShort": "Dark",
   "nav": {
     "about": "About",
+    "career": "Career",
+    "work": "Work",
     "stack": "Technologies",
-    "experience": "Experience",
-    "projects": "Projects",
-    "education": "Education",
-    "studies": "Studies",
     "contact": "Contact"
   },
+  "ctaProjects": "View projects",
+  "ctaContact": "Get in touch",
+  "askBarPrompt": "Ask me anything about my work, technologies, projects, or studies…",
+  "askBarBtn": "Chat",
+  "chatTitle": "Chat with me",
+  "chatSubtitle": "Answers grounded strictly in what is published on this page",
+  "chatCloseLabel": "Close chat",
+  "chatWelcomeTitle": "Hey there!",
+  "chatWelcomeBody": "Pick a topic below or type a question about my experience, technologies, projects, education, or studies.",
+  "askLabel": "Ask about what is on this page",
+  "askPlaceholder": "Type a question (e.g., LuizaLabs, Java, projects, Orca)…",
+  "askSend": "Send",
+  "aboutEyebrow": "About me",
   "aboutTitle": "About",
-  "lede": "Mid-level full-stack developer at LuizaLabs, on fulfillment systems. Assortment work is Java and Spring. Supply work is Node.js. The interface is React.",
-  "ctaProjects": "Projects",
-  "ctaContact": "Contact",
-  "stackTitle": "Technologies",
-  "stack": ["Java", "Spring", "Node.js", "React", "TypeScript", "Go", "MongoDB", "Kafka", "RabbitMQ", "GCP", "AWS", "Kibana", "Argo"],
+  "lede": "Mid-level full-stack developer at LuizaLabs, on the Fulfillment Experience Squad. Assortment work is Java and Spring. Supply work is Node.js. The interface is React.",
+  "aboutParagraphs": [
+    {
+      "before": "I'm a mid-level full-stack developer at ",
+      "highlight": "LuizaLabs",
+      "after": ", on the Fulfillment Experience Squad. On assortment, the backend runs on Java and Spring with MongoDB, Redis, Kafka, and GCP. On supply, Node.js. The interface is built with React microfrontends."
+    },
+    {
+      "before": "I monitor production applications with Kibana, Datadog, and Grafana, build Node.js BFF layers, and evolve stock modules with NestJS, Fastify, MySQL, and RabbitMQ, alongside PySpark and Airflow pipelines and SQL views for data teams.",
+      "highlight": "",
+      "after": ""
+    },
+    {
+      "before": "In my studies and actively at work, I use ",
+      "highlight": "agent orchestration, Orca, OpenSpec, and SDD",
+      "after": " to define contracts before writing code, while continuously deepening software architecture, Kubernetes, Go, RabbitMQ, and authentication (JWT, ACL, and RBAC)."
+    }
+  ],
+  "whatIDo": {
+    "line1Strong": "W",
+    "line1Muted": "HAT",
+    "line2Strong": "I",
+    "line2Accent": " DO"
+  },
+  "lanes": [
+    {
+      "title": "BACKEND & MESSAGING",
+      "subtitle": "Microservices with Java, Spring & Go",
+      "text": "On the fulfillment assortment and experience squads at LuizaLabs, I maintain microservices that approve, validate, and adjust product data using Java, Spring, MongoDB, Redis, Kafka, and GCP, plus prior AWS catalog services in Go and billing batches in Java."
+    },
+    {
+      "title": "SERVICES, BFF & PIPELINES",
+      "subtitle": "Node.js in supply & data integration",
+      "text": "On supply, I evolve stock modules with Node.js, NestJS, Fastify, MongoDB, MySQL, and RabbitMQ, build the BFF layer serving the frontend, and maintain PySpark and Airflow pipelines alongside SQL queries and views."
+    },
+    {
+      "title": "INTERFACE & OPERATIONS",
+      "subtitle": "React microfrontends & observability",
+      "text": "Building React and TypeScript microfrontends backed by Node.js BFFs, paired with day-to-day production observability across Kibana, Datadog, and Grafana."
+    }
+  ],
+  "lifecycleEyebrow": "End-to-End",
+  "layersTitle": "From the screen to operations",
+  "layersHint": "Each layer between the interface and monitoring. Click one to see what I do there.",
+  "layers": [
+    {
+      "title": "Interface · React & Angular",
+      "text": "The screen people see. Today, React and TypeScript microfrontends. On earlier projects, Angular screens (Serasa and the Cândido Empresarial ERP)."
+    },
+    {
+      "title": "BFF · Node.js",
+      "text": "Node.js backend-for-frontend layer adapting payloads and coordinating requests between microfrontends and domain services."
+    },
+    {
+      "title": "Services · Java, Node.js, PHP & Go",
+      "text": "This is where the business rules live. Java and Spring on assortment, Node.js with NestJS and Fastify on supply. Also Go at MadeiraMadeira, and PHP while supporting neighboring teams."
+    },
+    {
+      "title": "Data & Events · MongoDB, Kafka & RabbitMQ",
+      "text": "Storage and messaging across MongoDB, Redis, MySQL, Kafka, and RabbitMQ, supported by PySpark, Airflow, and SQL pipelines."
+    },
+    {
+      "title": "Operations · Kibana, Datadog & Grafana",
+      "text": "Production log, metric, and health monitoring across GCP and AWS workloads, with deployments tracked through Argo."
+    }
+  ],
   "experienceTitle": "Experience",
+  "careerHeadingTop": "My career",
+  "careerHeadingBottom": "experience",
   "jobs": [
     {
       "company": "LuizaLabs",
       "role": "Mid-level full-stack developer",
+      "badge": "NOW",
+      "current": true,
       "when": "June 2024 to present · remote",
       "body": [
-        "On the fulfillment assortment and experience squads, he maintains microservices that approve, validate, and adjust product data, using Java, Spring, MongoDB, Redis, Kafka, and GCP.",
-        "He watches the applications with Kibana, Datadog, and Grafana. On the interface, he builds React microfrontends and a Node.js BFF.",
-        "On supply, he evolves stock modules with NestJS, Fastify, MongoDB, MySQL, and RabbitMQ, plus PySpark and Airflow pipelines. He also writes SQL queries and views for the data team."
+        "On the fulfillment assortment and experience squads, I maintain microservices that approve, validate, and adjust product data, using Java, Spring, MongoDB, Redis, Kafka, and GCP.",
+        "I monitor applications with Kibana, Datadog, and Grafana. On the interface, I build React microfrontends and a Node.js BFF.",
+        "On supply, I evolve stock modules with NestJS, Fastify, MongoDB, MySQL, and RabbitMQ, plus PySpark and Airflow pipelines. I also write SQL queries and views for the data team."
       ]
     },
     {
       "company": "Marlabs Brasil",
       "role": "Full-stack developer",
+      "badge": "2023 — 2024",
+      "current": false,
       "when": "November 2023 to April 2024 · Uberaba",
       "body": [
-        "At Serasa, he built billing endpoints and changed the recognition batch, with Java, Spring, SQL Server, JUnit, and Mockito. He wrote T-SQL reports and contract screens in Angular and OutSystems.",
-        "At Stemmarket, he worked on the clinic system: orders, clients, documents, quotes, and profiles."
+        "At Serasa, I built billing endpoints and updated the recognition batch with Java, Spring, SQL Server, JUnit, and Mockito. I wrote T-SQL reports and contract screens in Angular and OutSystems.",
+        "At Stemmarket, I worked on the clinic system covering orders, clients, documents, quotes, and profiles."
       ]
     },
     {
       "company": "MadeiraMadeira",
       "role": "Systems analyst",
+      "badge": "2022 — 2023",
+      "current": false,
       "when": "June 2022 to September 2023 · Curitiba",
       "body": [
-        "On the catalog, he maintained monoliths and microservices with Node.js (Express, NestJS, and Serverless) and Go, on AWS (S3, SNS, SQS, and Lambda), with MongoDB and Redis.",
-        "He built internal libraries and CLIs, New Relic dashboards, and Jest tests. He also helped neighboring teams in PHP and Python repositories."
+        "On the catalog, I maintained monoliths and microservices with Node.js (Express, NestJS, and Serverless) and Go on AWS (S3, SNS, SQS, and Lambda), with MongoDB and Redis.",
+        "I built internal libraries and CLIs, New Relic dashboards, and Jest tests, and I supported neighboring teams in PHP and Python repositories."
       ]
     },
     {
       "company": "Usemobile",
       "role": "Full-stack developer",
+      "badge": "2022",
+      "current": false,
       "when": "January 2022 to April 2022 · Ouro Preto",
       "body": [
-        "On a fixed-scope backend, he used NestJS, Jest, TypeORM, and SQL Server. He sent Firebase notifications to mobile and web."
+        "On a fixed-scope backend, I used NestJS, Jest, TypeORM, and SQL Server. I sent mobile and web notifications through Firebase."
       ]
     },
     {
       "company": "Cândido Empresarial",
       "role": "Internship",
+      "badge": "2020 — 2021",
+      "current": false,
       "when": "September 2020 to April 2021 · Uberaba",
       "body": [
-        "On the ERP, he maintained scheduling, accounts payable, cash flow, and batches, with Angular, AdonisJS, and PostgreSQL. He also built dashboards and did occasional maintenance on the Delphi legacy system."
+        "On the ERP, I maintained scheduling, accounts payable, cash flow, and batches using Angular, AdonisJS, and PostgreSQL. I also built dashboards and did targeted Delphi legacy maintenance."
       ]
     }
   ],
-  "projectsTitle": "Projects",
-  "projects": [
-    {
-      "title": "Match log",
-      "summary": "A Java 17 technical challenge: read a match log, count kills, and store them in MongoDB, with Spring, Docker, and tests.",
-      "links": [
-        {
-          "href": "https://github.com/FelipeJhordan/luizalabs-java-challenge",
-          "label": "github.com/FelipeJhordan/luizalabs-java-challenge"
-        }
-      ]
-    },
-    {
-      "title": "Magalu challenge API",
-      "summary": "The API receives a file and returns the processed file.",
-      "links": [
-        {
-          "href": "https://github.com/FelipeJhordan/desafio-magalu-backend",
-          "label": "github.com/FelipeJhordan/desafio-magalu-backend"
-        }
-      ]
-    },
-    {
-      "title": "Magalu challenge interface",
-      "summary": "The front end covers navigation and form validation.",
-      "links": [
-        {
-          "href": "https://github.com/FelipeJhordan/desafio-magalu-frontend",
-          "label": "github.com/FelipeJhordan/desafio-magalu-frontend"
-        },
-        {
-          "href": "https://desafio-magalu-frontend.vercel.app/",
-          "label": "https://desafio-magalu-frontend.vercel.app/"
-        }
-      ]
-    }
-  ],
+  "educationEyebrow": "Academic background",
   "educationTitle": "Education",
   "education": [
     {
@@ -116,20 +176,208 @@
       "school": "Instituto Federal do Triângulo Mineiro"
     },
     {
-      "title": "Information Technology technician",
+      "title": "Information Technology Technician",
       "when": "March 2017 to August 2018",
       "school": "UFTM"
     }
   ],
-  "studiesTitle": "Studies",
+  "projectsTitle": "Projects",
+  "workHeadingPrefix": "My",
+  "workHeadingAccent": "Work",
+  "workToolsLabel": "Stack",
+  "stepPrev": "Previous project",
+  "stepNext": "Next project",
+  "stepDotLabel": "Go to project",
+  "projects": [
+    {
+      "category": "API · Social network",
+      "title": "Dev Hub",
+      "summary": "I built, with a group, the API for a social network for developers, with authentication, posts, comments, and files.",
+      "tools": "NestJS, Prisma, JWT, AWS",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/devhub-api",
+          "label": "github.com/FelipeJhordan/devhub-api"
+        }
+      ]
+    },
+    {
+      "category": "Mobile · Emotions",
+      "title": "Mood Manager",
+      "summary": "I built, with a group, an Android app to record emotions and view reports, with a Spring API.",
+      "tools": "Kotlin, Android, Spring, MySQL",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/mood-manager",
+          "label": "github.com/FelipeJhordan/mood-manager"
+        }
+      ]
+    },
+    {
+      "category": "Web · Devices",
+      "title": "AutoBlusy",
+      "summary": "I built, with a group, a web interface to follow devices connected to an Arduino.",
+      "tools": "Java, Spring Boot, Thymeleaf, MariaDB",
+      "links": [
+        {
+          "href": "https://github.com/FelipeJhordan/autoblusy",
+          "label": "github.com/FelipeJhordan/autoblusy"
+        }
+      ]
+    }
+  ],
+  "stackEyebrow": "Technologies",
+  "stackTitle": "Depth over logos",
+  "stackSubtitle": "The core technologies I use day to day.",
+  "stack": ["Java", "Spring", "Node.js", "PHP", "React", "Angular", "TypeScript", "Go", "MongoDB", "Kafka", "RabbitMQ", "GCP", "AWS", "Kibana", "Argo"],
+  "stackGroups": [
+    {
+      "icon": "code",
+      "title": "Backend & Languages",
+      "items": ["Java", "Spring", "Node.js", "PHP", "TypeScript", "Go"]
+    },
+    {
+      "icon": "database",
+      "title": "Data & Messaging",
+      "items": ["MongoDB", "Kafka", "RabbitMQ"]
+    },
+    {
+      "icon": "cloud",
+      "title": "Cloud & Operations",
+      "items": ["GCP", "AWS", "Kibana", "Argo"]
+    },
+    {
+      "icon": "layout",
+      "title": "Interface",
+      "items": ["React", "Angular"]
+    }
+  ],
+  "aiEyebrow": "Agentic & Spec-Driven",
+  "aiTitle": "How I build now",
+  "aiSubtitle": "I study orchestration, agents, Orca, OpenSpec, and SDD, and actively use them at work.",
+  "aiCards": [
+    {
+      "name": "Orca & Orchestration",
+      "role": "MULTI-AGENT WORKFLOWS",
+      "description": "Breaking changes into bounded tasks, running parallel workers, verifying behavior in a real browser, and keeping context clean across sessions.",
+      "tags": ["Orca", "Orchestration", "Agents"]
+    },
+    {
+      "name": "OpenSpec & SDD",
+      "role": "CONTRACT BEFORE CODE",
+      "description": "Spec-driven development where proposals, testable SHALL requirements, and atomic task lists are agreed upon and validated before implementation.",
+      "tags": ["OpenSpec", "SDD"]
+    }
+  ],
+  "flowEyebrow": "Interactive",
+  "flowTitle": "Spec First vs Code First",
+  "flowHint": "See the difference in how a change flows through stages.",
+  "flowKeyLabel": "Key Difference:",
+  "modes": [
+    {
+      "id": "spec",
+      "label": "Spec first",
+      "subtitle": "Contract before implementation",
+      "trail": ["Proposal", "Spec", "Tasks & Code"],
+      "stages": [
+        {
+          "name": "1. Proposal & Scope",
+          "rows": [
+            ["Goal", "Defined in proposal.md"],
+            ["Boundaries", "Explicit Goals & Non-Goals"],
+            ["Risk", "Ambiguity removed early"]
+          ]
+        },
+        {
+          "name": "2. Spec & Tasks",
+          "rows": [
+            ["Contract", "SHALL rules + scenarios"],
+            ["Breakdown", "Atomic tasks.md checklist"],
+            ["Validation", "openspec validate pre-code"]
+          ]
+        },
+        {
+          "name": "3. Code & Review",
+          "rows": [
+            ["Execution", "Orca dispatches bounded tasks"],
+            ["Verification", "Checked against spec scenarios"],
+            ["History", "Archived & synced contract"]
+          ]
+        }
+      ],
+      "note": "The change enters the spec first. Orca runs bounded tasks and OpenSpec keeps the contract aligned with the codebase."
+    },
+    {
+      "id": "code",
+      "label": "Code first",
+      "subtitle": "Implementation before contract",
+      "trail": ["Code", "Adjustment", "Spec later"],
+      "stages": [
+        {
+          "name": "1. Direct Coding",
+          "rows": [
+            ["Goal", "Implicit while editing files"],
+            ["Boundaries", "Decided ad hoc per file"],
+            ["Risk", "Mismatches surface late"]
+          ]
+        },
+        {
+          "name": "2. Rework & Patches",
+          "rows": [
+            ["Contract", "Reverse-engineered by trial"],
+            ["Breakdown", "Coupled edits collide"],
+            ["Validation", "Manual fixes after breakage"]
+          ]
+        },
+        {
+          "name": "3. Spec Later",
+          "rows": [
+            ["Execution", "Docs chase shipped code"],
+            ["Verification", "High risk of spec drift"],
+            ["History", "Design intent gets lost"]
+          ]
+        }
+      ],
+      "note": "When code runs ahead without a contract, rework costs more and documentation drifts behind reality."
+    }
+  ],
+  "studiesEyebrow": "Continuous learning",
+  "studiesTitle": "What informs my engineering",
+  "studiesNote": "I study orchestration, agents, Orca, OpenSpec, and SDD, and I use that at work.",
   "studies": [
     "Kubernetes",
     "RabbitMQ",
     "Authentication and authorization: JWT, ACL, and RBAC",
     "Software architecture fundamentals",
-    "Go"
+    "Go",
+    "Orchestration",
+    "Agents",
+    "Orca",
+    "OpenSpec",
+    "SDD"
   ],
+  "studyCards": [
+    {
+      "title": "Kubernetes & Go",
+      "category": "Infrastructure & Services",
+      "text": "Container orchestration, workload resilience, and lean low-overhead backend services written in Go."
+    },
+    {
+      "title": "RabbitMQ & Software Architecture",
+      "category": "Messaging & System Design",
+      "text": "Asynchronous messaging, queue topologies, domain decoupling, and distributed software architecture fundamentals."
+    },
+    {
+      "title": "Authentication & Authorization",
+      "category": "Application Security",
+      "text": "Identity and access control patterns covering JWT tokens, access control lists (ACL), and role-based permissions (RBAC)."
+    }
+  ],
+  "contactEyebrow": "Contact",
   "contactTitle": "Contact",
+  "contactEmailHeading": "Email",
+  "contactSocialHeading": "Social",
+  "contactLocationHeading": "Location",
   "contacts": [
     {
       "href": "mailto:felipejordan.alves@gmail.com",
@@ -137,15 +385,39 @@
     },
     {
       "href": "https://www.linkedin.com/in/felipejhordanalves/",
-      "label": "linkedin.com/in/felipejhordanalves"
+      "label": "LinkedIn"
     },
     {
       "href": "https://github.com/FelipeJhordan",
-      "label": "github.com/FelipeJhordan"
+      "label": "GitHub"
+    },
+    {
+      "href": "https://wa.me/5534996535688?text=Hi%20Felipe%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk.",
+      "label": "WhatsApp",
+      "icon": "whatsapp"
     }
   ],
   "footer": "Felipe Jhordan · Uberaba, Minas Gerais",
+  "footerYear": "© 2026",
   "jobTitle": "Mid-level full-stack developer",
-  "personDescription": "Mid-level full-stack developer at LuizaLabs, on fulfillment systems. Backend in Java and Node.js, interface in React.",
-  "noscript": "Enable JavaScript to read this page."
+  "personDescription": "Mid-level full-stack developer at LuizaLabs, on the Fulfillment Experience Squad. Backend in Java and Node.js, interface in React.",
+  "noscript": "Enable JavaScript to use the interactive features on this page.",
+  "ask": {
+    "suggestions": [
+      { "id": "experience", "label": "Experience" },
+      { "id": "stack", "label": "Technologies" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "education", "label": "Education" },
+      { "id": "studies", "label": "Studies & Orca" }
+    ],
+    "answers": {
+      "experience": "At LuizaLabs since June 2024, I work as a mid-level full-stack developer on fulfillment (assortment and supply). Previously: Marlabs Brasil (Serasa and Stemmarket), MadeiraMadeira, Usemobile, and Cândido Empresarial.",
+      "stack": "Core stack: Java, Spring, Node.js, PHP, React, Angular, TypeScript, Go, MongoDB, Kafka, RabbitMQ, GCP, AWS, Kibana, and Argo — alongside Redis, MySQL, NestJS, Fastify, PySpark, Airflow, Datadog, and Grafana across squads.",
+      "projects": "Three featured repositories: Dev Hub (a social-network API in NestJS), Mood Manager (an Android app and a Spring API), and AutoBlusy (a Spring web interface for devices).",
+      "education": "Graduated in Systems Analysis and Development from Instituto Federal do Triângulo Mineiro (March 2018 to December 2023) and Information Technology Technician from UFTM (March 2017 to August 2018).",
+      "studies": "I study orchestration, agents, Orca, OpenSpec, and SDD and apply them actively at work, alongside Kubernetes, RabbitMQ, Go, software architecture fundamentals, and authentication/authorization (JWT, ACL, and RBAC).",
+      "contact": "Reach me by email at felipejordan.alves@gmail.com, on WhatsApp, on LinkedIn (linkedin.com/in/felipejhordanalves), or on GitHub (github.com/FelipeJhordan). Based in Uberaba, MG, Brazil, working remotely."
+    },
+    "fallback": "I only answer from what is published on this page: experience, technologies, projects, education, studies, or contact."
+  }
 }
