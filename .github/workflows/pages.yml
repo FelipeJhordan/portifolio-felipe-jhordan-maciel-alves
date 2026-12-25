@@ -1,0 +1,62 @@
+name: Publish GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Assemble the public site
+        run: |
+          set -eu
+          mkdir _site
+          cp index.html robots.txt sitemap.xml .nojekyll _site/
+          cp -r css js i18n _site/
+          test ! -e _site/openspec
+          test ! -e _site/.github
+          test ! -e _site/CNAME
+          test -f _site/index.html
+          test -d _site/css
+          test -d _site/js
+          test -d _site/i18n
+          test -f _site/sitemap.xml
+          test -f _site/robots.txt
+          test -f _site/.nojekyll
+          find _site -print | sort
+
+      - name: Upload the site artifact
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+          # .nojekyll is a hidden file. The default skip would leave it out of the artifact.
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
